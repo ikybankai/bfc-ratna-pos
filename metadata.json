@@ -1,0 +1,6 @@
+{
+  "name": "BFC RATNA — POS Warung Geprek",
+  "description": "Aplikasi Point of Sale (POS) kasir offline untuk Warung Geprek BFC RATNA dengan manajemen produk, stok, riwayat transaksi, laporan penjualan, dan cetak struk thermal 58mm/80mm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

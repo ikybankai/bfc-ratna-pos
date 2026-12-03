@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.BFCRatna" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/orange_container</item>
+        <item name="android:statusBarColor">@color/orange_primary</item>
+        <item name="android:windowBackground">@color/surface_light</item>
+    </style>
+</resources>

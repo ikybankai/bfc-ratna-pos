@@ -1,0 +1,7 @@
+<resources>
+    <color name="orange_primary">#EA580C</color>
+    <color name="orange_primary_dark">#C2410C</color>
+    <color name="orange_container">#FFEDD5</color>
+    <color name="surface_light">#F6F6F6</color>
+    <color name="surface_dark">#111111</color>
+</resources>
